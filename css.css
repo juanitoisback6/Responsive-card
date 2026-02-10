@@ -1,0 +1,40 @@
+*{
+          background-color: black;
+          color: white;
+}
+
+.image-container{
+position: relative;
+
+}
+
+.image{
+           
+          width: 100%;
+}
+
+.status-badge{
+          border-radius: 100px;
+          background-color: green;
+          width: clamp(20px, 5vw, 50px);
+          height: clamp(20px, 5vw, 50px);
+          position: absolute;
+          top: -8px;
+          right: -6px;
+          aspect-ratio: 1 / 1;
+}
+
+.card{
+        position: relative;  
+}
+
+.follow-btn{
+position: sticky;
+bottom: 0%;
+left: 0%;
+width: 100%;
+background-color: #1da1f2;
+padding: 12px;
+border: none;
+cursor: pointer;
+}
